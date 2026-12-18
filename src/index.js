@@ -6,5 +6,6 @@ export function capitalize(text) {
 
 /** Collapse runs of whitespace into a single space and trim the ends. */
 export function squish(text) {
+  if (text == null) return "";
   return String(text).replace(/\s+/g, " ").trim();
 }

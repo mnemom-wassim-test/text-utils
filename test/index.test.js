@@ -10,3 +10,8 @@ test("capitalize", () => {
 test("squish", () => {
   assert.equal(squish("  a   b \n c "), "a b c");
 });
+
+test("squish returns empty string for null and undefined", () => {
+  assert.equal(squish(null), "");
+  assert.equal(squish(undefined), "");
+});
